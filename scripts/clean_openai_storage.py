@@ -12,6 +12,7 @@ load_dotenv()
 import openai
 
 def main():
+    #main function 
     files = openai.files.list()
     batch_files = [f for f in files.data if f.purpose in ("batch", "batch_output")]
 
